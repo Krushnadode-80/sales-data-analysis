@@ -1,6 +1,7 @@
 import pandas as pd
 
 # Load data
+
 df = pd.read_csv("../data/sales.csv")
 
 # Create total sales column
